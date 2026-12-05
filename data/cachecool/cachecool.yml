@@ -1,0 +1,13 @@
+name: "Cachecool"
+description: "Opinionated, self-hosted website builder for static small-business sites. Start from a finished HTML template, edit text, images and links in a field editor, then publish to a subdomain or your own domain. Per-page SEO, contact forms and static page caching. MIT licensed."
+source_url: "https://cache.cool/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "static-sites"
+  - "small-business"
+  - "mit"
+icon_url: "https://icons.duckduckgo.com/ip3/cache.cool.ico"
+markdown: "## Pricing\n\nFreemium. Free to start on a subdomain; paid plans add a custom domain, more websites and more storage.\n\n## Links\n\n- Website: <https://cache.cool/>\n- Repository: <https://github.com/mahyarrezghi/cachecool>\n\nLicense: MIT.\n"
+updated_at: "2026-12-06 00:15"
