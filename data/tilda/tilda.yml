@@ -1,0 +1,11 @@
+name: "Tilda"
+description: "Block-based website constructor popular for editorial landing pages and small sites, with a free starter plan."
+source_url: "https://tilda.cc/"
+category: "Website Builders"
+tags:
+  - "freemium"
+  - "drag-and-drop"
+  - "visual-editor"
+icon_url: "https://icons.duckduckgo.com/ip3/tilda.cc.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://tilda.cc/>\n"
+updated_at: "2026-12-07 17:21"

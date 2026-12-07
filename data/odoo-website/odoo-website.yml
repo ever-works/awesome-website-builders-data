@@ -1,0 +1,9 @@
+name: "Odoo Website"
+description: "Website builder module inside the Odoo business suite with drag-and-drop blocks and ecommerce integration."
+source_url: "https://www.odoo.com/app/website"
+category: "Website Builders"
+tags:
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/www.odoo.com.ico"
+markdown: "## Links\n\n- Website: <https://www.odoo.com/app/website>\n"
+updated_at: "2026-12-07 17:21"

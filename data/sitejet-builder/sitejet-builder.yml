@@ -1,0 +1,9 @@
+name: "Sitejet Builder"
+description: "Website builder aimed at agencies that manage many client sites, with a white-label dashboard and multi-user roles."
+source_url: "https://www.sitejet.io/"
+category: "Website Builders"
+tags:
+  - "drag-and-drop"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sitejet.io.ico"
+markdown: "## Links\n\n- Website: <https://www.sitejet.io/>\n"
+updated_at: "2026-12-07 17:21"

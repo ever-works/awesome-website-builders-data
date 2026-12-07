@@ -1,0 +1,10 @@
+name: "Wappler"
+description: "Desktop development environment for building web apps and sites visually, with server and database workflows."
+source_url: "https://wappler.io/"
+category: "Website Builders"
+tags:
+  - "desktop"
+  - "low-code"
+icon_url: "https://icons.duckduckgo.com/ip3/wappler.io.ico"
+markdown: "## Links\n\n- Website: <https://wappler.io/>\n"
+updated_at: "2026-12-07 17:21"

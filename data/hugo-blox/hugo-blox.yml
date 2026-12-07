@@ -1,0 +1,9 @@
+name: "Hugo Blox"
+description: "Website builder for academics and teams that produces sites from templates on top of Hugo."
+source_url: "https://hugoblox.com/"
+category: "Website Builders"
+tags:
+  - "templates"
+icon_url: "https://icons.duckduckgo.com/ip3/hugoblox.com.ico"
+markdown: "## Links\n\n- Website: <https://hugoblox.com/>\n"
+updated_at: "2026-12-07 17:21"

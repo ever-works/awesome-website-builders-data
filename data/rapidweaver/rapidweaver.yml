@@ -1,0 +1,9 @@
+name: "RapidWeaver"
+description: "Mac application for building websites with themes and plugins, exporting the result to any web host."
+source_url: "https://www.realmacsoftware.com/rapidweaver/"
+category: "Website Builders"
+tags:
+  - "desktop"
+icon_url: "https://icons.duckduckgo.com/ip3/www.realmacsoftware.com.ico"
+markdown: "## Links\n\n- Website: <https://www.realmacsoftware.com/rapidweaver/>\n"
+updated_at: "2026-12-07 17:21"

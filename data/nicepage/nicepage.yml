@@ -1,0 +1,10 @@
+name: "Nicepage"
+description: "Site builder offered as a desktop app, web app, and plugins, with blocks and templates for exporting sites or themes."
+source_url: "https://nicepage.com/"
+category: "Website Builders"
+tags:
+  - "desktop"
+  - "drag-and-drop"
+icon_url: "https://icons.duckduckgo.com/ip3/nicepage.com.ico"
+markdown: "## Links\n\n- Website: <https://nicepage.com/>\n"
+updated_at: "2026-12-07 17:21"
