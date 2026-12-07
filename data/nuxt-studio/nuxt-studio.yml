@@ -1,0 +1,10 @@
+name: "Nuxt Studio"
+description: "Hosted editor for Nuxt Content sites that lets teams edit pages and content in the browser and commit to Git."
+source_url: "https://nuxt.studio/"
+category: "No-Code Site Builders"
+tags:
+  - "visual-editor"
+  - "git-based"
+icon_url: "https://icons.duckduckgo.com/ip3/nuxt.studio.ico"
+markdown: "## Links\n\n- Website: <https://nuxt.studio/>\n"
+updated_at: "2026-12-07 17:21"
