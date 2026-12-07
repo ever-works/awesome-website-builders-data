@@ -1,0 +1,11 @@
+name: "Sveltia CMS"
+description: "Open-source Git-based CMS positioned as a modern successor to Netlify CMS."
+source_url: "https://github.com/sveltia/sveltia-cms"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "git-based"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://github.com/sveltia/sveltia-cms>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:21"

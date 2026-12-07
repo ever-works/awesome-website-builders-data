@@ -1,0 +1,9 @@
+name: "Authory"
+description: "Portfolio service that automatically archives a writer's published articles and presents them on a personal site."
+source_url: "https://authory.com/"
+category: "One-Page & Portfolio Sites"
+tags:
+  - "portfolio"
+icon_url: "https://icons.duckduckgo.com/ip3/authory.com.ico"
+markdown: "## Links\n\n- Website: <https://authory.com/>\n"
+updated_at: "2026-12-07 17:21"

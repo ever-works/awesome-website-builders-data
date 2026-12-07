@@ -1,0 +1,11 @@
+name: "GetSimple CMS"
+description: "Small open-source XML-based CMS for simple sites."
+source_url: "https://get-simple.info/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "flat-file"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/get-simple.info.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://get-simple.info/>\n- Repository: <https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:21"

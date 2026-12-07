@@ -1,0 +1,9 @@
+name: "Feather"
+description: "Notion-based blog and website publisher with a custom domain and analytics."
+source_url: "https://feather.so/"
+category: "One-Page & Portfolio Sites"
+tags:
+  - "notion"
+icon_url: "https://icons.duckduckgo.com/ip3/feather.so.ico"
+markdown: "## Links\n\n- Website: <https://feather.so/>\n"
+updated_at: "2026-12-07 17:21"

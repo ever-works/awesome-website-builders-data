@@ -1,0 +1,10 @@
+name: "IONOS Website Builder"
+description: "Hosted website builder from IONOS with section-based editing, templates, and domain and hosting packages."
+source_url: "https://www.ionos.com/websites/website-builder"
+category: "Website Builders"
+tags:
+  - "paid"
+  - "drag-and-drop"
+icon_url: "https://icons.duckduckgo.com/ip3/www.ionos.com.ico"
+markdown: "## Links\n\n- Website: <https://www.ionos.com/websites/website-builder>\n"
+updated_at: "2026-12-07 17:21"

@@ -1,0 +1,10 @@
+name: "Pinegrow"
+description: "Desktop web editor that offers visual editing for HTML, Bootstrap, Tailwind, and WordPress themes."
+source_url: "https://pinegrow.com/"
+category: "Website Builders"
+tags:
+  - "desktop"
+  - "visual-builder"
+icon_url: "https://icons.duckduckgo.com/ip3/pinegrow.com.ico"
+markdown: "## Links\n\n- Website: <https://pinegrow.com/>\n"
+updated_at: "2026-12-07 17:21"

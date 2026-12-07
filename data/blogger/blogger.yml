@@ -1,0 +1,9 @@
+name: "Blogger"
+description: "Google's free blogging service with templates and custom domain support."
+source_url: "https://www.blogger.com/"
+category: "Website Builders"
+tags:
+  - "free-plan"
+icon_url: "https://icons.duckduckgo.com/ip3/www.blogger.com.ico"
+markdown: "## Pricing\n\nFree.\n\n## Links\n\n- Website: <https://www.blogger.com/>\n"
+updated_at: "2026-12-07 17:21"

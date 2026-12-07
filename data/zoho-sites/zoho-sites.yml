@@ -1,0 +1,9 @@
+name: "Zoho Sites"
+description: "Website builder inside the Zoho suite, connecting site content with Zoho CRM and other business apps."
+source_url: "https://www.zoho.com/sites/"
+category: "Website Builders"
+tags:
+  - "drag-and-drop"
+icon_url: "https://icons.duckduckgo.com/ip3/www.zoho.com.ico"
+markdown: "## Links\n\n- Website: <https://www.zoho.com/sites/>\n"
+updated_at: "2026-12-07 17:21"

@@ -1,0 +1,10 @@
+name: "Anvil"
+description: "Platform for building web apps entirely in Python with a drag-and-drop designer."
+source_url: "https://anvil.works/"
+category: "No-Code Site Builders"
+tags:
+  - "low-code"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/anvil.works.ico"
+markdown: "## Links\n\n- Website: <https://anvil.works/>\n"
+updated_at: "2026-12-07 17:21"

@@ -1,0 +1,10 @@
+name: "WebsiteBuilder.com"
+description: "Hosted site builder with templates and an editor, sold as a subscription with a domain and hosting."
+source_url: "https://www.websitebuilder.com/"
+category: "Website Builders"
+tags:
+  - "paid"
+  - "drag-and-drop"
+icon_url: "https://icons.duckduckgo.com/ip3/www.websitebuilder.com.ico"
+markdown: "## Links\n\n- Website: <https://www.websitebuilder.com/>\n"
+updated_at: "2026-12-07 17:21"

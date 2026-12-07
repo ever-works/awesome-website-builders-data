@@ -1,0 +1,11 @@
+name: "Pico CMS"
+description: "Open-source flat-file CMS that builds pages from Markdown files."
+source_url: "https://picocms.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "flat-file"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/picocms.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://picocms.org/>\n- Repository: <https://github.com/picocms/Pico>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:21"

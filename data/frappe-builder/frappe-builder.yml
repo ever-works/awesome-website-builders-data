@@ -1,0 +1,10 @@
+name: "Frappe Builder"
+description: "Open-source visual page builder from the Frappe team for designing and publishing websites."
+source_url: "https://frappe.io/builder"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "visual-builder"
+icon_url: "https://icons.duckduckgo.com/ip3/frappe.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://frappe.io/builder>\n- Repository: <https://github.com/frappe/builder>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:21"

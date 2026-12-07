@@ -1,0 +1,10 @@
+name: "Solidus"
+description: "Open-source Ruby on Rails ecommerce framework forked from Spree."
+source_url: "https://solidus.io/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/solidus.io.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://solidus.io/>\n- Repository: <https://github.com/solidusio/solidus>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:21"

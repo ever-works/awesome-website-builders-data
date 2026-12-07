@@ -1,0 +1,11 @@
+name: "Joomla"
+description: "Open-source PHP content management system for building websites and online applications."
+source_url: "https://www.joomla.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "cms"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.joomla.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.joomla.org/>\n- Repository: <https://github.com/joomla/joomla-cms>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 17:21"

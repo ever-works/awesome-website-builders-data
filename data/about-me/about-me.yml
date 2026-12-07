@@ -1,0 +1,9 @@
+name: "About.me"
+description: "Personal landing page service for presenting a short bio and links."
+source_url: "https://about.me/"
+category: "One-Page & Portfolio Sites"
+tags:
+  - "freemium"
+icon_url: "https://icons.duckduckgo.com/ip3/about.me.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://about.me/>\n"
+updated_at: "2026-12-07 17:21"

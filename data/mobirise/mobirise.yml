@@ -1,0 +1,10 @@
+name: "Mobirise"
+description: "Offline-capable website builder based on blocks and themes that exports static sites."
+source_url: "https://mobirise.com/"
+category: "Website Builders"
+tags:
+  - "desktop"
+  - "drag-and-drop"
+icon_url: "https://icons.duckduckgo.com/ip3/mobirise.com.ico"
+markdown: "## Links\n\n- Website: <https://mobirise.com/>\n"
+updated_at: "2026-12-07 17:21"

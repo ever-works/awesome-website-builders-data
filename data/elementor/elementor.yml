@@ -1,0 +1,11 @@
+name: "Elementor"
+description: "Visual page builder plugin for WordPress with a drag-and-drop editor, widgets, and theme-building tools."
+source_url: "https://elementor.com/"
+category: "Website Builders"
+tags:
+  - "freemium"
+  - "wordpress"
+  - "visual-builder"
+icon_url: "https://icons.duckduckgo.com/ip3/elementor.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://elementor.com/>\n"
+updated_at: "2026-12-07 17:21"

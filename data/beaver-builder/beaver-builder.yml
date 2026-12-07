@@ -1,0 +1,11 @@
+name: "Beaver Builder"
+description: "Front-end page builder plugin for WordPress sites with modules, templates, and a lighter free edition."
+source_url: "https://www.wpbeaverbuilder.com/"
+category: "Website Builders"
+tags:
+  - "freemium"
+  - "wordpress"
+  - "visual-builder"
+icon_url: "https://icons.duckduckgo.com/ip3/www.wpbeaverbuilder.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.wpbeaverbuilder.com/>\n"
+updated_at: "2026-12-07 17:21"

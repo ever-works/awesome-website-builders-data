@@ -1,0 +1,11 @@
+name: "Mozello"
+description: "Latvian website builder with multilingual support and an online store option, offered with a free plan and paid tiers."
+source_url: "https://www.mozello.com/"
+category: "Website Builders"
+tags:
+  - "freemium"
+  - "drag-and-drop"
+  - "e-commerce"
+icon_url: "https://icons.duckduckgo.com/ip3/www.mozello.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.mozello.com/>\n"
+updated_at: "2026-12-07 17:21"

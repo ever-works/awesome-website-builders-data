@@ -1,0 +1,10 @@
+name: "Statamic"
+description: "Laravel-based flat-file CMS with a control panel for editing content."
+source_url: "https://statamic.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "cms"
+  - "flat-file"
+icon_url: "https://icons.duckduckgo.com/ip3/statamic.com.ico"
+markdown: "## Links\n\n- Website: <https://statamic.com/>\n"
+updated_at: "2026-12-07 17:21"

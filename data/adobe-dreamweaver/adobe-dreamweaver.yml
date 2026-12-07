@@ -1,0 +1,10 @@
+name: "Adobe Dreamweaver"
+description: "Adobe's desktop editor that combines a visual design view with a code editor for building web pages."
+source_url: "https://www.adobe.com/products/dreamweaver.html"
+category: "Website Builders"
+tags:
+  - "paid"
+  - "desktop"
+icon_url: "https://icons.duckduckgo.com/ip3/www.adobe.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.adobe.com/products/dreamweaver.html>\n"
+updated_at: "2026-12-07 17:21"

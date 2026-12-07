@@ -1,0 +1,10 @@
+name: "Concrete CMS"
+description: "Open-source PHP content management system with in-page editing and a block-based layout system."
+source_url: "https://www.concretecms.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/www.concretecms.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.concretecms.org/>\n- Repository: <https://github.com/concretecms/concretecms>\n"
+updated_at: "2026-12-07 17:21"

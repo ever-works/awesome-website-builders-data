@@ -1,0 +1,10 @@
+name: "Cargo"
+description: "Design-focused site builder used by artists and studios to publish portfolios with custom layouts."
+source_url: "https://cargo.site/"
+category: "Website Builders"
+tags:
+  - "portfolio"
+  - "visual-builder"
+icon_url: "https://icons.duckduckgo.com/ip3/cargo.site.ico"
+markdown: "## Links\n\n- Website: <https://cargo.site/>\n"
+updated_at: "2026-12-07 17:21"

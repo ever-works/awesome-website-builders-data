@@ -1,0 +1,11 @@
+name: "Flextype"
+description: "Open-source flat-file CMS that stores content as files."
+source_url: "https://flextype.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "flat-file"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/flextype.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://flextype.org/>\n- Repository: <https://github.com/flextype/flextype>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:21"

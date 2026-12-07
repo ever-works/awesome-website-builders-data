@@ -1,0 +1,11 @@
+name: "Bludit"
+description: "Open-source flat-file CMS for blogs and small sites that stores content in JSON files."
+source_url: "https://www.bludit.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "flat-file"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/www.bludit.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.bludit.com/>\n- Repository: <https://github.com/bludit/bludit>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:21"

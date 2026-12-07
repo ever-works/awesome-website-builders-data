@@ -1,0 +1,9 @@
+name: "Taplink"
+description: "Mini-site and link-in-bio builder with order forms and messenger integrations."
+source_url: "https://taplink.at/"
+category: "One-Page & Portfolio Sites"
+tags:
+  - "link-in-bio"
+icon_url: "https://icons.duckduckgo.com/ip3/taplink.at.ico"
+markdown: "## Links\n\n- Website: <https://taplink.at/>\n"
+updated_at: "2026-12-07 17:21"

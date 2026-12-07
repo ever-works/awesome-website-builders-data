@@ -1,0 +1,11 @@
+name: "Silex"
+description: "Free and open-source visual website builder that runs in the browser and can be self-hosted, publishing static sites."
+source_url: "https://www.silex.me/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "visual-builder"
+icon_url: "https://icons.duckduckgo.com/ip3/www.silex.me.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.silex.me/>\n- Repository: <https://github.com/silexlabs/Silex>\n\nLicense: AGPL-3.0.\n"
+updated_at: "2026-12-07 17:21"

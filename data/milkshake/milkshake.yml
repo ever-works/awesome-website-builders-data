@@ -1,0 +1,10 @@
+name: "Milkshake"
+description: "Mobile app for creating a multi-card website from a phone."
+source_url: "https://milkshake.app/"
+category: "One-Page & Portfolio Sites"
+tags:
+  - "link-in-bio"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/milkshake.app.ico"
+markdown: "## Links\n\n- Website: <https://milkshake.app/>\n"
+updated_at: "2026-12-07 17:21"

@@ -1,0 +1,9 @@
+name: "Stitch"
+description: "Google Labs experiment that generates UI designs and front-end code from prompts and images."
+source_url: "https://stitch.google.com/"
+category: "AI Website Builders"
+tags:
+  - "ai-powered"
+icon_url: "https://icons.duckduckgo.com/ip3/stitch.google.com.ico"
+markdown: "## Links\n\n- Website: <https://stitch.google.com/>\n"
+updated_at: "2026-12-07 17:21"
