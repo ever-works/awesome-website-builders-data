@@ -1,0 +1,10 @@
+name: "Bio.link"
+description: "Simple link-in-bio page creator for sharing a set of links."
+source_url: "https://bio.link/"
+category: "One-Page & Portfolio Sites"
+tags:
+  - "link-in-bio"
+  - "simple"
+icon_url: "https://icons.duckduckgo.com/ip3/bio.link.ico"
+markdown: "## Links\n\n- Website: <https://bio.link/>\n"
+updated_at: "2026-12-07 17:21"
