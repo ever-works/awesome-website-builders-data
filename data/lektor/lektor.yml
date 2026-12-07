@@ -1,0 +1,10 @@
+name: "Lektor"
+description: "Open-source Python static site generator with a web-based admin interface."
+source_url: "https://www.getlektor.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/www.getlektor.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.getlektor.com/>\n- Repository: <https://github.com/lektor/lektor>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:21"

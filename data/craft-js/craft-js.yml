@@ -1,0 +1,10 @@
+name: "Craft.js"
+description: "React framework for building extensible drag-and-drop page editors."
+source_url: "https://craft.js.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "react"
+icon_url: "https://icons.duckduckgo.com/ip3/craft.js.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://craft.js.org/>\n- Repository: <https://github.com/prevwong/craft.js>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:21"

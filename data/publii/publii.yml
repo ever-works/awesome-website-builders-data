@@ -1,0 +1,10 @@
+name: "Publii"
+description: "Open-source desktop CMS that generates static websites and publishes them to hosting services."
+source_url: "https://getpublii.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "desktop"
+icon_url: "https://icons.duckduckgo.com/ip3/getpublii.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://getpublii.com/>\n- Repository: <https://github.com/GetPublii/Publii>\n\nLicense: GPL-3.0.\n"
+updated_at: "2026-12-07 17:21"

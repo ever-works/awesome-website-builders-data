@@ -1,0 +1,11 @@
+name: "PrestaShop"
+description: "Open-source PHP ecommerce platform with themes and modules."
+source_url: "https://prestashop.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "e-commerce"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/prestashop.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://prestashop.com/>\n- Repository: <https://github.com/PrestaShop/PrestaShop>\n"
+updated_at: "2026-12-07 17:21"

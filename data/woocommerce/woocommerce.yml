@@ -1,0 +1,11 @@
+name: "WooCommerce"
+description: "Open-source ecommerce plugin for WordPress that adds a store, cart, and checkout."
+source_url: "https://woocommerce.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "e-commerce"
+  - "wordpress"
+icon_url: "https://icons.duckduckgo.com/ip3/woocommerce.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://woocommerce.com/>\n- Repository: <https://github.com/woocommerce/woocommerce>\n"
+updated_at: "2026-12-07 17:21"

@@ -1,0 +1,11 @@
+name: "Craft CMS"
+description: "PHP content management system that offers flexible content modeling and templating for custom websites."
+source_url: "https://craftcms.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "self-hosted"
+  - "cms"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/craftcms.com.ico"
+markdown: "## Links\n\n- Website: <https://craftcms.com/>\n"
+updated_at: "2026-12-07 17:21"

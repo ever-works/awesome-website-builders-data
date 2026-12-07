@@ -1,0 +1,11 @@
+name: "Typemill"
+description: "Open-source flat-file CMS focused on writing documentation and web publications."
+source_url: "https://typemill.net/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "flat-file"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/typemill.net.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://typemill.net/>\n"
+updated_at: "2026-12-07 17:21"

@@ -1,0 +1,11 @@
+name: "Drupal"
+description: "Open-source content management framework used to build websites with structured content and extensive modules."
+source_url: "https://www.drupal.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "cms"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.drupal.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.drupal.org/>\n- Repository: <https://github.com/drupal/drupal>\n"
+updated_at: "2026-12-07 17:21"

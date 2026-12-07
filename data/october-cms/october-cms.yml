@@ -1,0 +1,10 @@
+name: "October CMS"
+description: "Laravel-based CMS with a file-based theme system and a plugin marketplace."
+source_url: "https://octobercms.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "cms"
+icon_url: "https://icons.duckduckgo.com/ip3/octobercms.com.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://octobercms.com/>\n- Repository: <https://github.com/octobercms/october>\n"
+updated_at: "2026-12-07 17:21"

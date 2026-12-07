@@ -1,0 +1,11 @@
+name: "Silverstripe CMS"
+description: "Open-source PHP CMS with a page-tree admin and a framework for custom sites."
+source_url: "https://www.silverstripe.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "cms"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/www.silverstripe.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://www.silverstripe.org/>\n- Repository: <https://github.com/silverstripe/silverstripe-cms>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:21"

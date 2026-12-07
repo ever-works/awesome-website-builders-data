@@ -1,0 +1,11 @@
+name: "Microweber"
+description: "Open-source drag-and-drop website builder and CMS with a built-in online shop, written in PHP."
+source_url: "https://microweber.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "cms"
+  - "drag-and-drop"
+icon_url: "https://icons.duckduckgo.com/ip3/microweber.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://microweber.org/>\n- Repository: <https://github.com/microweber/microweber>\n\nLicense: MIT.\n"
+updated_at: "2026-12-07 17:21"

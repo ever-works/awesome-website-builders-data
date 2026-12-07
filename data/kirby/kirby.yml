@@ -1,0 +1,11 @@
+name: "Kirby"
+description: "File-based PHP CMS with a customizable admin panel."
+source_url: "https://getkirby.com/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "cms"
+  - "flat-file"
+  - "php"
+icon_url: "https://icons.duckduckgo.com/ip3/getkirby.com.ico"
+markdown: "## Links\n\n- Website: <https://getkirby.com/>\n"
+updated_at: "2026-12-07 17:21"

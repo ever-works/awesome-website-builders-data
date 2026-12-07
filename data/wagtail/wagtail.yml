@@ -1,0 +1,11 @@
+name: "Wagtail"
+description: "Open-source Django-based CMS with a flexible page model and an editor-friendly admin."
+source_url: "https://wagtail.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "cms"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/wagtail.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://wagtail.org/>\n- Repository: <https://github.com/wagtail/wagtail>\n\nLicense: BSD-3-Clause.\n"
+updated_at: "2026-12-07 17:21"

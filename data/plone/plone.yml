@@ -1,0 +1,11 @@
+name: "Plone"
+description: "Open-source Python CMS used for intranets and public sites."
+source_url: "https://plone.org/"
+category: "Open-Source & Self-Hosted"
+tags:
+  - "open-source"
+  - "cms"
+  - "python"
+icon_url: "https://icons.duckduckgo.com/ip3/plone.org.ico"
+markdown: "## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://plone.org/>\n- Repository: <https://github.com/plone/Products.CMFPlone>\n\nLicense: LGPL-3.0.\n"
+updated_at: "2026-12-07 17:21"
