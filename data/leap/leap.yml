@@ -1,0 +1,10 @@
+name: "Leap"
+description: "AI developer agent that builds apps from prompts and deploys them to your own AWS or GCP cloud account, with code you own."
+source_url: "https://leap.new/"
+category: "AI Website Builders"
+tags:
+  - "ai-powered"
+  - "web-apps"
+icon_url: "https://icons.duckduckgo.com/ip3/leap.new.ico"
+markdown: "## Links\n\n- Website: <https://leap.new/>\n"
+updated_at: "2026-12-07 17:21"
