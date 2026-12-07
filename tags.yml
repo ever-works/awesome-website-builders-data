@@ -86,3 +86,45 @@
   name: "Animation"
 - id: photography
   name: "Photography"
+- id: visual-editor
+  name: "Visual Editor"
+- id: simple
+  name: "Simple"
+- id: landing-pages
+  name: "Landing Pages"
+- id: desktop
+  name: "Desktop"
+- id: creatives
+  name: "Creatives"
+- id: low-code
+  name: "Low-Code"
+- id: store-builder
+  name: "Store Builder"
+- id: digital-products
+  name: "Digital Products"
+- id: creators
+  name: "Creators"
+- id: headless
+  name: "Headless"
+- id: react
+  name: "React"
+- id: webflow
+  name: "Webflow"
+- id: funnels
+  name: "Funnels"
+- id: mobile
+  name: "Mobile"
+- id: link-in-bio
+  name: "Link-in-Bio"
+- id: notion
+  name: "Notion"
+- id: website-builder
+  name: "Website Builder"
+- id: python
+  name: "Python"
+- id: git-based
+  name: "Git-Based"
+- id: php
+  name: "PHP"
+- id: flat-file
+  name: "Flat-File"
