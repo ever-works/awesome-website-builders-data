@@ -1,0 +1,10 @@
+name: "Velluma"
+description: "Desktop editor for Linux that builds and edits a static site by eye, on its own files: each change goes into the HTML element or CSS rule that owns it. Free during the beta."
+source_url: "https://velluma.exotools.dev/"
+category: "Website Builders"
+tags:
+  - "desktop"
+  - "visual-builder"
+icon_url: "https://velluma.exotools.dev/icon.svg"
+markdown: "## Pricing\n\nFree with every feature during the beta.\n\n## Links\n\n- Website: <https://velluma.exotools.dev/>\n"
+updated_at: "2026-12-18 21:50"
