@@ -1,0 +1,13 @@
+name: "AgencyX"
+description: "Hosted website builder for small businesses and agencies, with templates, a drag-and-drop editor, blog, forms, contacts and hosting. Sites can also be edited by chat, from the built-in assistant or from Claude and ChatGPT over MCP. Free plan available."
+source_url: "https://agencyx.dev/"
+category: "Website Builders"
+tags:
+  - "drag-and-drop"
+  - "small-business"
+  - "ai-powered"
+  - "hosting"
+  - "freemium"
+icon_url: "https://agencyx.dev/brand/agencyx-mark.svg"
+markdown: "## Pricing\n\nFreemium. The Free plan has one editor, 10 pages, 10 blog posts, 250 MB of storage and an agencyx.dev address, with a \"Made with AgencyX\" badge. Pro is $15 and Max $35 per editor per site per month (USD), and both allow your own domain.\n\n## Links\n\n- Website: <https://agencyx.dev/>\n- Pricing: <https://agencyx.dev/pricing>\n"
+updated_at: "2026-12-26 12:00"
